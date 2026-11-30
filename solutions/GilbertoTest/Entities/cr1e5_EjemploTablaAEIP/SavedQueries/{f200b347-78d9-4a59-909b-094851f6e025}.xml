@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>0</isdefault>
+    <savedqueryid>{f200b347-78d9-4a59-909b-094851f6e025}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="cr1e5_newcolumn" select="1" icon="1" preview="1">
+        <row name="result" id="cr1e5_ejemplotablaaeipid">
+          <cell name="cr1e5_newcolumn" width="300" />
+          <cell name="createdon" width="125" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="cr1e5_ejemplotablaaeip">
+          <attribute name="cr1e5_ejemplotablaaeipid" />
+          <attribute name="cr1e5_newcolumn" />
+          <attribute name="createdon" />
+          <order attribute="cr1e5_newcolumn" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="1" />
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Inactive EjemploTablaAEIPS" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>
